@@ -377,7 +377,7 @@ function renderAttackNode(event) {
   container.appendChild(node);
   renderAttackLines();
 }
-const socket = new WebSocket("ws://127.0.0.1:8766");
+const socket = new WebSocket(`${location.protocol === "https:" ? "wss:" : "ws:"}//${location.host}/ws`);
 
 socket.onopen = () => {
   $("connection-label").textContent = "Live";

@@ -28,6 +28,7 @@ flowchart TD
     K[Deception Scenarios] --> L[Read-only FUSE Filesystem]
     J --> L
 
+```
 ## Quick start (local dashboard)
 
 Use Python 3.11 for the repository's reproducible environment:
